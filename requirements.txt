@@ -1,0 +1,11 @@
+easyocr
+opencv-python
+flask
+flask-cors
+torch
+pillow
+numpy
+pyodbc
+
+# Raspberry Pi uniquement (installer manuellement sur le Pi)
+# picamera2  -> sudo apt install -y python3-picamera2
